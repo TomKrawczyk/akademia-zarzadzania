@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akademia</title>
+<meta name="description" content="Interaktywna akademia szkoleniowa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress-bar"><i id="pbar"></i></div>
+<button class="menu-btn" id="menuBtn" aria-label="Otwórz menu">☰</button>
+<div class="scrim" id="scrim"></div>
+<div class="wrap">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head">
+      <div class="logo">
+        <span class="leaf" id="logoIcon">◆</span>
+        <div class="logo-txt"><span id="logoTitle">Akademia</span><small id="logoSub">szkolenie interaktywne</small></div>
+      </div>
+      <div class="prog-mini">
+        <span id="progTxt">0 / 0 modułów</span>
+        <div class="pm-track"><i id="pmFill"></i></div>
+      </div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="sidebar-foot">Materiał szkoleniowy. Moduły możesz czytać w dowolnej kolejności.</div>
+  </aside>
+  <main class="main">
+    <div class="content" id="content"></div>
+  </main>
+</div>
+<script src="tresc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
