@@ -62,6 +62,13 @@
     var h = (location.hash || '').replace('#s', ''), n = parseInt(h, 10);
     if (!isNaN(n) && n - 1 !== i) go(n - 1);
   });
+  var tx = 0, ty = 0;
+  document.addEventListener('touchstart', function (e) { if (e.touches.length === 1) { tx = e.touches[0].clientX; ty = e.touches[0].clientY; } }, { passive: true });
+  document.addEventListener('touchend', function (e) {
+    if (!e.changedTouches.length) return;
+    var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) go(dx < 0 ? i + 1 : i - 1);
+  }, { passive: true });
   var cl = document.getElementById('olClose');
   if (cl) cl.addEventListener('click', function () { document.body.classList.remove('show-outline'); });
   render();
