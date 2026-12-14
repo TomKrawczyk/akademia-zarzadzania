@@ -151,3 +151,12 @@ a{color:inherit}
   .pager{flex-direction:column}
   .pager .btn{justify-content:center}
 }
+
+/* --- v2: prezentacja + drobne --- */
+.nav-deck{background:rgba(201,168,117,.12);border-left-color:var(--gold) !important;color:#f5e7cd !important;font-weight:600}
+.chip-deck{border-color:rgba(201,168,117,.55);color:#f0dfc4;background:rgba(201,168,117,.14);text-decoration:none}
+.chip-deck:hover{background:rgba(201,168,117,.26)}
+.mini-h{font-size:14.5px;color:#0A0F24;margin:18px 0 6px;font-weight:700;letter-spacing:.01em}
+.quote.gold{border-left-color:var(--gold);background:#faf4e8;color:#6b4f1d}
+.quote.gold b{color:#8a5f14}
+.tbl td:first-child{font-weight:500}
