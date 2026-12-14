@@ -22,3 +22,13 @@ window.SLIDES = {
     { k: 'Zamknięcie', t: 'Styl jest odpowiedzią, nie cechą', quote: 'Mandat daje ci prawo do instruowania. Autorytet daje ci prawo do delegowania.', n: 'Zamknięcie: zarządzanie to decyzja o tym, ile wsparcia i ile dyrektywy dać dziś, temu człowiekowi, w tym zadaniu.' }
   ]
 };
+
+/* --- grafiki (dopięte automatycznie) --- */
+window.SLIDES.slides[0].img = 'img/cover.png';
+window.SLIDES.slides[0].big = true;
+window.SLIDES.slides[2].fig = 'img/zarz-weber.svg';
+window.SLIDES.slides[2].cap = 'Trzy źródła legitymizacji. Mandat jest dany, autorytet wypracowany.';
+window.SLIDES.slides[7].fig = 'img/zarz-blanchard.svg';
+window.SLIDES.slides[7].cap = 'Cztery style i cztery poziomy gotowości — dopasowanie decyduje o wyniku.';
+window.SLIDES.slides[16].fig = 'img/zarz-90.svg';
+window.SLIDES.slides[16].cap = 'Pierwsze 90 dni: od poznawania do delegowania na dowodach.';

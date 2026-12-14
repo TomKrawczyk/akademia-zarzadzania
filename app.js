@@ -124,6 +124,7 @@
     return '<div class="hero"><span class="kicker">' + (A.kicker || 'Akademia') + '</span><h1>' + A.title + '</h1><p>' + A.subtitle + '</p>' +
       (chips ? '<div class="chips">' + chips + '</div>' : '') +
       '<div class="chips" style="margin-top:10px"><a class="chip chip-deck" href="prezentacja.html">▶ Otwórz prezentację (' + (A.deckCount || '') + ' slajdów)</a></div>' +
+      '<a class="coverbanner" href="prezentacja.html" aria-label="Otwórz prezentację"><img src="img/cover.png" alt="Okładka prezentacji: ' + A.title + '" loading="lazy"><span class="cb-label">Prezentacja · ' + (A.deckCount || '') + ' slajdów</span></a>' +
       (statHtml ? '<div class="stat-row">' + statHtml + '</div>' : '') + '</div>' +
       (A.intro ? '<div class="module">' + A.intro.map(block).join('') + '</div>' : '') +
       '<h2 style="font-family:Playfair Display,Georgia,serif;font-size:22px;color:#0A0F24;margin:30px 0 4px">Program szkolenia</h2>' +
