@@ -83,6 +83,7 @@
       case 'warn': return '<div class="warn">' + b.v + '</div>';
       case 'card': return '<div class="card">' + b.v + '</div>';
       case 'md': return parseMd(b.v);
+      case 'img': return '<figure class="mfig"><img src="' + b.src + '" alt="' + (b.alt || '') + '" loading="lazy">' + (b.cap ? '<figcaption>' + b.cap + '</figcaption>' : '') + '</figure>';
       case 'tbl': return '<div class="tbl-wrap"><table class="tbl"><thead><tr>' + b.head.map(function (h) { return '<th>' + h + '</th>'; }).join('') + '</tr></thead><tbody>' + b.rows.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
       case 'tiles': return '<div class="tiles">' + b.items.map(function (i) { return '<div class="tile"><div class="big">' + i.big + '</div><div class="lbl">' + i.lbl + '</div></div>'; }).join('') + '</div>';
       case 'scene': return '<div class="scene"><div class="scene-title">' + (b.title || 'Scenka') + '</div>' + b.lines.map(function (l) { return '<div class="bubble ' + (l.cls || 'k') + '"><span class="who">' + (l.who || '') + '</span>' + l.text + '</div>'; }).join('') + (b.note ? '<div class="note">' + b.note + '</div>' : '') + '</div>';

@@ -172,3 +172,17 @@ To nie jest miękka rozmowa. To rozmowa, w której odpowiedzialność zostaje na
     ]
   });
 })();
+
+/* --- figury merytoryczne dopięte do modułów --- */
+(function () {
+  var A = window.ACADEMY;
+  var MAP = {
+    '09': ['img/zarz-weber.svg', 'Trzy źródła legitymizacji władzy.'],
+    '10': ['img/zarz-blanchard.svg', 'Style kierowania a poziomy gotowości.'],
+    '12': ['img/zarz-90.svg', 'Pierwsze 90 dni nowego lidera.'],
+  };
+  A.parts.forEach(function (p) { p.modules.forEach(function (m) {
+    var e = MAP[m.n]; if (!e) return;
+    m.blocks = (m.blocks || []).concat([{ t: 'img', src: e[0], alt: e[1], cap: e[1] }]);
+  }); });
+})();
