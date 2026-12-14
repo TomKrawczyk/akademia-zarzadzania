@@ -198,7 +198,7 @@ window.ACADEMY = {
             { t: 'p', v: 'Najczęstszy błąd w informacji zwrotnej to ocena osoby zamiast opisania zachowania: „jesteś nieuważny” zamiast „w trzech mailach zabrakło ceny”. Ocena wywołuje obronę, opis zachowania umożliwia zmianę.' },
             { t: 'h', v: 'Model SBI' },
             { t: 'tbl', head: ['Element', 'Co mówisz', 'Przykład'], rows: [
-              ['<b>S</b>ytuacja', 'kiedy i gdzie', '„na wczorajszej rozmowie z klientem z Ostrowca”'],
+              ['<b>S</b>ytuacja', 'kiedy i gdzie', '„na wczorajszej rozmowie z klientem z Radomia”'],
               ['<b>B</b>ehawior', 'co dokładnie zrobił', '„przerwałeś mu w połowie pytania o budżet”'],
               ['<b>I</b>mpact', 'jaki to miało skutek', '„klient zamilkł i wrócił do tematu po dwóch minutach”']
             ] },
@@ -212,7 +212,7 @@ window.ACADEMY = {
               'zamknięcie: co ja mam zrobić, żeby ci było łatwiej'
             ] },
             { t: 'quote', v: 'Pracownik nie odchodzi z powodu trudnej rozmowy. Odchodzi z powodu braku rozmów.' },
-            { t: 'warn', v: '<b>Nie chwal ogólnie.</b> „Dobra robota” jest miłe i bezużyteczne. „Wczorajsza rozmowa z Ostrowcem: zamknąłeś temat w 12 minut, bo zapytałeś o koszt bezczynności” uczy, co powtórzyć.' }
+            { t: 'warn', v: '<b>Nie chwal ogólnie.</b> „Dobra robota” jest miłe i bezużyteczne. „Wczorajsza rozmowa z klientem z Radomia: zamknąłeś temat w 12 minut, bo zapytałeś o koszt bezczynności” uczy, co powtórzyć.' }
           ],
           key: [
             'SBI: sytuacja, behawior, wpływ — potem pytanie o jego perspektywę.',
@@ -221,7 +221,7 @@ window.ACADEMY = {
           ],
           quiz: {
             q: 'Który feedback jest zgodny z modelem SBI?',
-            opts: ['„Jesteś za mało dokładny”', '„W ofercie dla Ostrowca (S) była stara cena (B), klient zapytał, która obowiązuje (I)”', '„Musisz się bardziej starać”', '„Wszyscy widzą, że masz problem z ofertami”'],
+            opts: ['„Jesteś za mało dokładny”', '„W ofercie dla Radomia (S) była stara cena (B), klient zapytał, która obowiązuje (I)”', '„Musisz się bardziej starać”', '„Wszyscy widzą, że masz problem z ofertami”'],
             a: 1,
             why: 'Tylko ta wypowiedź opisuje sytuację, konkretne zachowanie i jego skutek — bez oceny osoby i bez ogólników.'
           }
