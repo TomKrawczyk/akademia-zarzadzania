@@ -18,6 +18,7 @@
 
   /* ---------- mini-markup ---------- */
   function inline(s) { return s; }
+  function mdInline(t) { return String(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
   function parseMd(src) {
     var lines = String(src).replace(/\r/g, '').split('\n');
     var out = [], para = [], list = null, tbl = null;
@@ -52,7 +53,7 @@
       para.push(t);
     }
     fp(); fl(); ft();
-    return out.join('');
+    return mdInline(out.join(''));
   }
   function htmlToText(h) { var d = document.createElement('div'); d.innerHTML = h; return d.textContent || ''; }
   function moduleHtml(m) { return (m.blocks || []).map(block).join('') + (m.md ? parseMd(m.md) : ''); }

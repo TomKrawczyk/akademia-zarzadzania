@@ -177,3 +177,5 @@ a{color:inherit}
 .chip-dl{border-color:var(--gold);color:#8a6c3f;background:#fdf8ee;font-weight:600}
 .chip-dl:hover{background:#f6ecd9}
 .chip-lab{border:none;background:none;color:var(--muted);padding-left:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.svgbox{display:block;margin:0}
+.svgbox svg{width:100%;height:auto;display:block}
