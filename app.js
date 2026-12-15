@@ -213,4 +213,15 @@
   window.addEventListener('hashchange', route);
   renderNav();
   route();
+
+  (function podChip() {
+    if (location.protocol === 'file:') return;
+    fetch('dist/audio/index.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (list) {
+      if (!list || !list.length) return;
+      var tot = list.reduce(function (a, b) { return a + (b.dur || 0); }, 0);
+      window.__podLabel = '🎧 Wersja audio: ' + list.length + ' odc., ' + Math.round(tot / 60) + ' min';
+      var el = document.getElementById('podChip');
+      if (el) el.textContent = window.__podLabel;
+    }).catch(function () {});
+  })();
 })();
