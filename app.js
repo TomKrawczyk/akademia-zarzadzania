@@ -1,5 +1,11 @@
 /* Shared engine v2: window.ACADEMY (+ opcjonalne rozszerzenia z tresc2.js) */
 (function () {
+  function slugName() {
+    var parts = location.pathname.split('/').filter(Boolean);
+    var last = parts.length ? parts[parts.length - 1] : '';
+    if (last.indexOf('.') > -1) last = parts.length > 1 ? parts[parts.length - 2] : '';
+    return last || 'akademia';
+  }
   var A = window.ACADEMY;
   if (!A) { document.getElementById('content').innerHTML = '<p>Brak treści.</p>'; return; }
 
@@ -125,6 +131,9 @@
     return '<div class="hero"><span class="kicker">' + (A.kicker || 'Akademia') + '</span><h1>' + A.title + '</h1><p>' + A.subtitle + '</p>' +
       (chips ? '<div class="chips">' + chips + '</div>' : '') +
       '<div class="chips" style="margin-top:10px"><a class="chip chip-deck" href="prezentacja.html">▶ Otwórz prezentację (' + (A.deckCount || '') + ' slajdów)</a></div>' +
+      '<div class="chips" style="margin-top:10px"><span class="chip chip-lab">E-book:</span>' +
+      '<a class="chip chip-dl" href="dist/' + slugName() + '.pdf" download>Pobierz PDF</a>' +
+      '<a class="chip chip-dl" href="dist/' + slugName() + '.epub" download>Pobierz EPUB</a></div>' +
       '<a class="coverbanner" href="prezentacja.html" aria-label="Otwórz prezentację"><img src="img/cover.png" alt="Okładka prezentacji: ' + A.title + '" loading="lazy"><span class="cb-label">Prezentacja · ' + (A.deckCount || '') + ' slajdów</span></a>' +
       (statHtml ? '<div class="stat-row">' + statHtml + '</div>' : '') + '</div>' +
       (A.intro ? '<div class="module">' + A.intro.map(block).join('') + '</div>' : '') +

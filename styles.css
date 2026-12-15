@@ -172,3 +172,8 @@ a{color:inherit}
 .mfig{margin:24px 0 6px;background:#0A0F24;border-radius:12px;padding:12px;border:1px solid rgba(10,15,36,.15)}
 .mfig img{width:100%;display:block;border-radius:8px}
 .mfig figcaption{font-size:12.5px;line-height:1.55;color:#5b6779;margin-top:10px;padding:0 4px}
+
+/* --- e-book --- */
+.chip-dl{border-color:var(--gold);color:#8a6c3f;background:#fdf8ee;font-weight:600}
+.chip-dl:hover{background:#f6ecd9}
+.chip-lab{border:none;background:none;color:var(--muted);padding-left:0;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
