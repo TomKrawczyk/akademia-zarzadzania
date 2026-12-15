@@ -135,6 +135,7 @@
       '<div class="chips" style="margin-top:10px"><span class="chip chip-lab">E-book:</span>' +
       '<a class="chip chip-dl" href="dist/' + slugName() + '.pdf" download>Pobierz PDF</a>' +
       '<a class="chip chip-dl" href="dist/' + slugName() + '.epub" download>Pobierz EPUB</a></div>' +
+      '<div class="chips" style="margin-top:10px"><a class="chip chip-pod" id="podChip" href="podcast.html">🎧 Wersja audio (lektor AI)</a></div>' +
       '<a class="coverbanner" href="prezentacja.html" aria-label="Otwórz prezentację"><img src="img/cover.png" alt="Okładka prezentacji: ' + A.title + '" loading="lazy"><span class="cb-label">Prezentacja · ' + (A.deckCount || '') + ' slajdów</span></a>' +
       (statHtml ? '<div class="stat-row">' + statHtml + '</div>' : '') + '</div>' +
       (A.intro ? '<div class="module">' + A.intro.map(block).join('') + '</div>' : '') +

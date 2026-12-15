@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Akademia Zarządzania</title>
+    <link>https://tomkrawczyk.github.io/akademia-zarzadzania/</link>
+    <language>pl</language>
+    <description>Wersja audio akademii: Akademia Zarządzania. Lektor AI.</description>
+    <itunes:author>Akademie szkoleniowe</itunes:author>
+    <itunes:summary>Cały materiał akademii czytany przez lektora AI, moduł po module.</itunes:summary>
+    <itunes:image href="https://tomkrawczyk.github.io/akademia-zarzadzania/img/cover.png"/>
+    <image><url>https://tomkrawczyk.github.io/akademia-zarzadzania/img/cover.png</url><title>Akademia Zarządzania</title><link>https://tomkrawczyk.github.io/akademia-zarzadzania/</link></image>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:21 +0000</lastBuildDate>
+    <item>
+      <title>01 · Awans to zmiana zawodu, nie nagroda</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/01-awans-to-zmiana-zawodu-nie-nagroda.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/01-awans-to-zmiana-zawodu-nie-nagroda.mp3" length="1076701" type="audio/mpeg"/>
+      <itunes:duration>2:14</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 01 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>02 · Weber: skąd bierze się posłuch</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/02-weber-skad-bierze-sie-posuch.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/02-weber-skad-bierze-sie-posuch.mp3" length="1407707" type="audio/mpeg"/>
+      <itunes:duration>2:56</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 02 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>03 · Cztery poziomy gotowości (R1–R4)</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/03-cztery-poziomy-gotowosci-r1r4.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/03-cztery-poziomy-gotowosci-r1r4.mp3" length="1110493" type="audio/mpeg"/>
+      <itunes:duration>2:19</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 03 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>04 · Cztery style kierowania (S1–S4)</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/04-cztery-style-kierowania-s1s4.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/04-cztery-style-kierowania-s1s4.mp3" length="1187099" type="audio/mpeg"/>
+      <itunes:duration>2:28</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 04 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>05 · Dopasowanie i nadzór</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/05-dopasowanie-i-nadzor.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/05-dopasowanie-i-nadzor.mp3" length="1255823" type="audio/mpeg"/>
+      <itunes:duration>2:37</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 05 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>06 · Feedback SBI i rozmowa 1:1</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/06-feedback-sbi-i-rozmowa-1-1.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/06-feedback-sbi-i-rozmowa-1-1.mp3" length="1127572" type="audio/mpeg"/>
+      <itunes:duration>2:21</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 06 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>07 · Delegowanie i rozliczanie</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/07-delegowanie-i-rozliczanie.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/07-delegowanie-i-rozliczanie.mp3" length="1034067" type="audio/mpeg"/>
+      <itunes:duration>2:09</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 07 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>08 · Plan rozwoju lidera na 90 dni</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/08-plan-rozwoju-lidera-na-90-dni.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/08-plan-rozwoju-lidera-na-90-dni.mp3" length="1185943" type="audio/mpeg"/>
+      <itunes:duration>2:28</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 08 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>09 · Weber: władza, panowanie i biurokracja</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/09-weber-wadza-panowanie-i-biurokracja.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/09-weber-wadza-panowanie-i-biurokracja.mp3" length="1701665" type="audio/mpeg"/>
+      <itunes:duration>3:33</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 09 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>10 · Blanchard: R1–R4 i S1–S4 bez uproszczeń</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/10-blanchard-r1r4-i-s1s4-bez-uproszczen.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/10-blanchard-r1r4-i-s1s4-bez-uproszczen.mp3" length="1522918" type="audio/mpeg"/>
+      <itunes:duration>3:10</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 10 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>11 · Weber × Blanchard: mandat, autorytet, styl</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/11-weber-blanchard-mandat-autorytet-styl.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/11-weber-blanchard-mandat-autorytet-styl.mp3" length="1366821" type="audio/mpeg"/>
+      <itunes:duration>2:51</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 11 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>12 · Kultura odpowiedzialności</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/12-kultura-odpowiedzialnosci.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-zarzadzania/dist/audio/12-kultura-odpowiedzialnosci.mp3" length="1294420" type="audio/mpeg"/>
+      <itunes:duration>2:42</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 12 akademii Akademia Zarządzania, czyta lektor AI.</description>
+    </item>
+  </channel>
+</rss>
